@@ -1,0 +1,723 @@
+{
+  "name": "Kusznik Burzy v2 | Witchhunter",
+  "author": "ChatGPT",
+  "description": "22.12.2026 · Jedna kusza. 1–13 Freeze i rozbicie, od 14 Galvanic Rounds, od 31 Shockburst Shards po Shock. Spirit 30/60/90 · Herald of Thunder, Wind Dancer, Attrition. Numery pasywów podają kolejność.",
+  "ascendancy": "Mercenary2",
+  "passives": [
+    {
+      "id": "projectiles18",
+      "additional_text": "001 • Projectile Damage"
+    },
+    {
+      "id": "dexterity26",
+      "additional_text": "002 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity27",
+      "additional_text": "003 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity28",
+      "additional_text": "004 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "additional_text": "005 • Remorseless"
+    },
+    {
+      "id": "projectiles7",
+      "additional_text": "006 • Projectile Damage"
+    },
+    {
+      "id": "projectiles6__",
+      "additional_text": "007 • Projectile Damage"
+    },
+    {
+      "id": "projectiles28_",
+      "additional_text": "008 • Ricochet • Premia do obrażeń pocisków. Główny bełt Galvanic Rounds nie może przeskakiwać."
+    },
+    {
+      "id": "dexterity29",
+      "additional_text": "009 od 4 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity30_",
+      "additional_text": "010 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "strength37",
+      "additional_text": "011 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "crossbow27",
+      "additional_text": "012 • Bolt Speed"
+    },
+    {
+      "id": "crossbow29",
+      "additional_text": "013 • Specialised Shots"
+    },
+    {
+      "id": "strength36",
+      "additional_text": "014 od 11 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "life_regeneration25",
+      "additional_text": "015 • Life Regeneration"
+    },
+    {
+      "id": "life_regeneration17_",
+      "additional_text": "016 • Hard to Kill"
+    },
+    {
+      "id": "two_handed7",
+      "additional_text": "017 od 14 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed5_",
+      "additional_text": "018 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed6",
+      "additional_text": "019 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed20",
+      "additional_text": "020 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed17",
+      "additional_text": "021 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed18",
+      "additional_text": "022 • Overwhelm"
+    },
+    {
+      "id": "attributes30_",
+      "additional_text": "023 od 11 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity13",
+      "additional_text": "024 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "attributes42",
+      "additional_text": "025 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity73",
+      "additional_text": "026 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "attributes46",
+      "additional_text": "027 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "crossbow11",
+      "additional_text": "028 • Crossbow Reload Speed"
+    },
+    {
+      "id": "crossbow12",
+      "additional_text": "029 • Crossbow Reload Speed"
+    },
+    {
+      "id": "crossbow13",
+      "additional_text": "030 • Rapid Reload • Mniej czasu na przeładowanie. Przydaje się szczególnie przy Shockburst Shards."
+    },
+    {
+      "id": "strength82",
+      "additional_text": "031 od 25 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity79",
+      "additional_text": "032 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "strength81",
+      "additional_text": "033 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity77",
+      "additional_text": "034 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "crossbow1",
+      "additional_text": "035 • Crossbow Damage"
+    },
+    {
+      "id": "crossbow2",
+      "additional_text": "036 • Crossbow Damage"
+    },
+    {
+      "id": "crossbow3",
+      "additional_text": "037 • Crossbow Damage"
+    },
+    {
+      "id": "crossbow14",
+      "additional_text": "038 • Reusable Ammunition • Po niedawnym przeładowaniu każdy strzał ma 30% szansy nie zużyć amunicji."
+    },
+    {
+      "id": "crossbow15_",
+      "additional_text": "039 • Crossbow Reload Speed"
+    },
+    {
+      "id": "crossbow16",
+      "additional_text": "040 • Crossbow Reload Speed"
+    },
+    {
+      "id": "crossbow18",
+      "additional_text": "041 • Full Salvo • Strzel z obu rodzajów amunicji w ciągu 10 s. Razem dają 50% increased do obrażeń kuszy."
+    },
+    {
+      "id": "jewel_slot1975",
+      "additional_text": "042 od 38 • Jewel Socket • Od Reusable Ammunition w stronę Efficient Loading. Włóż klejnot z premią do kuszy lub błyskawic, gdy go znajdziesz."
+    },
+    {
+      "id": "crossbow23",
+      "additional_text": "043 • Crossbow Reload Speed"
+    },
+    {
+      "id": "crossbow26",
+      "additional_text": "044 • Efficient Loading • 30% szansy na natychmiastowe przeładowanie. Działa automatycznie."
+    },
+    {
+      "id": "attributes8_",
+      "additional_text": "045 od 34 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "lightning24",
+      "additional_text": "046 • Lightning Damage"
+    },
+    {
+      "id": "lightning25",
+      "additional_text": "047 • Lightning Damage"
+    },
+    {
+      "id": "lightning26_",
+      "additional_text": "048 • Lightning Penetration"
+    },
+    {
+      "id": "lightning35",
+      "additional_text": "049 • Flash Storm • Większa szansa na Shock i przebicie odporności na błyskawice."
+    },
+    {
+      "id": "lightning_penetration14",
+      "additional_text": "050 od 47 • Lightning Damage"
+    },
+    {
+      "id": "lightning_penetration16",
+      "additional_text": "051 • Lightning Damage"
+    },
+    {
+      "id": "lightning_penetration28",
+      "additional_text": "052 • Lightning Rod • 30% szans, że obrażenia od błyskawic z trafienia będą Lucky."
+    },
+    {
+      "id": "movement_speed8_",
+      "additional_text": "053 od 24 • Movement Speed"
+    },
+    {
+      "id": "movement_speed11",
+      "additional_text": "054 • Adrenaline Rush"
+    },
+    {
+      "id": "spell_suppression8",
+      "additional_text": "055 od 24 • Ailment Threshold"
+    },
+    {
+      "id": "spell_suppression14",
+      "additional_text": "056 • Natural Immunity"
+    },
+    {
+      "id": "boss_slaying2_",
+      "additional_text": "057 od 45 • Attack Damage"
+    },
+    {
+      "id": "boss_slaying7",
+      "additional_text": "058 • Attack Damage"
+    },
+    {
+      "id": "boss_slaying4",
+      "additional_text": "059 • Attack Speed"
+    },
+    {
+      "id": "boss_slaying10",
+      "additional_text": "060 • Giantslayer • Pomaga nałożyć Shock na rzadkich wrogów i bossów."
+    },
+    {
+      "id": "strength38",
+      "additional_text": "061 od 14 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "armour_and_evasion4",
+      "additional_text": "062 • Armour and Evasion"
+    },
+    {
+      "id": "armour_and_evasion13",
+      "additional_text": "063 • Backup Plan"
+    },
+    {
+      "id": "armour_and_evasion27",
+      "additional_text": "064 od 5 • Armour and Evasion"
+    },
+    {
+      "id": "armour_and_evasion28",
+      "additional_text": "065 • Feel no Pain"
+    },
+    {
+      "id": "life_regeneration24",
+      "additional_text": "066 od 16 • Life Regeneration"
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "additional_text": "067 • Battle-hardened"
+    },
+    {
+      "id": "attributes60",
+      "additional_text": "068 od 27 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity71",
+      "additional_text": "069 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "attributes47",
+      "additional_text": "070 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity64",
+      "additional_text": "071 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "attributes43",
+      "additional_text": "072 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity63",
+      "additional_text": "073 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "exploiting_elemental_ailments1",
+      "additional_text": "074 • Damage against Ailments"
+    },
+    {
+      "id": "exploiting_elemental_ailments2",
+      "additional_text": "075 • Damage against Ailments"
+    },
+    {
+      "id": "exploiting_elemental_ailments15",
+      "additional_text": "076 • Exploit • Trafienia w porażony cel zyskują obrażenia. Shock trwa dłużej."
+    },
+    {
+      "id": "attributes73",
+      "additional_text": "077 od 73 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "elemental_attacks12",
+      "additional_text": "078 • Elemental Attack Damage"
+    },
+    {
+      "id": "elemental_attacks8",
+      "additional_text": "079 • Catalysis"
+    },
+    {
+      "id": "elemental_attacks6",
+      "additional_text": "080 • Elemental Attack Damage"
+    },
+    {
+      "id": "dexterity12_",
+      "additional_text": "081 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity54",
+      "additional_text": "082 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "shock3",
+      "additional_text": "083 • Shock Effect"
+    },
+    {
+      "id": "shock4",
+      "additional_text": "084 • Shock Effect"
+    },
+    {
+      "id": "shock15",
+      "additional_text": "085 • Shock Effect"
+    },
+    {
+      "id": "shock6",
+      "additional_text": "086 • Frazzled • Z punktami 83–85 zwiększa siłę Twojego Shock łącznie o 75%. Pomaga także sojusznikom. Dodatkowo poprawia regenerację many."
+    },
+    {
+      "id": "strength87",
+      "additional_text": "087 od 71 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity65_",
+      "additional_text": "088 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "accuracy24",
+      "additional_text": "089 • Accuracy"
+    },
+    {
+      "id": "accuracy15",
+      "additional_text": "090 • Accuracy"
+    },
+    {
+      "id": "accuracy27",
+      "additional_text": "091 • Accuracy"
+    },
+    {
+      "id": "accuracy19",
+      "additional_text": "092 • Locked On • Sprawdź celność, zwłaszcza przy zmianie kuszy."
+    },
+    {
+      "id": "strength43",
+      "additional_text": "093 od 4 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity33",
+      "additional_text": "094 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity31",
+      "additional_text": "095 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "dexterity23_",
+      "additional_text": "096 • STR +5. W razie potrzeby wybierz atrybut wymagany przez sprzęt lub gem."
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "additional_text": "097 • Blur"
+    },
+    {
+      "id": "armour_and_evasion42_",
+      "additional_text": "098 od 27 • Deflection"
+    },
+    {
+      "id": "armour_and_evasion39",
+      "additional_text": "099 • Deflection"
+    },
+    {
+      "id": "armour_and_evasion41",
+      "additional_text": "100 • Brinerot Ferocity"
+    },
+    {
+      "id": "armour_and_evasion35_",
+      "additional_text": "101 od 99 • Deflection"
+    },
+    {
+      "id": "armour_and_evasion36_",
+      "additional_text": "102 • Deflection"
+    },
+    {
+      "id": "armour_and_evasion37",
+      "additional_text": "103 • Mutewind Agility"
+    },
+    {
+      "id": "armour_and_evasion43",
+      "additional_text": "104 od 98 • Deflection"
+    },
+    {
+      "id": "armour_and_evasion44",
+      "additional_text": "105 • Redblade Discipline • Wraz z punktami 100 i 103 część pancerza chroni przed każdym z trzech żywiołów."
+    },
+    {
+      "id": "flasks19_",
+      "additional_text": "106 od 97 • Life and Mana Flask Recovery"
+    },
+    {
+      "id": "flasks21",
+      "additional_text": "107 • Combat Alchemy"
+    },
+    {
+      "id": "flasks20_",
+      "additional_text": "108 • Life and Mana Flask Recovery"
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "additional_text": "109 • Honed Instincts"
+    },
+    {
+      "id": "exploiting_elemental_ailments8",
+      "additional_text": "110 • Ailment Chance"
+    },
+    {
+      "id": "exploiting_elemental_ailments10",
+      "additional_text": "111 • Vile Wounds • 33% increased do obrażeń z trafień przeciw celom z dolegliwością, np. Shock."
+    },
+    {
+      "id": "evasion4",
+      "additional_text": "112 od 97 • Evasion and Reduced Movement Penalty"
+    },
+    {
+      "id": "evasion39",
+      "additional_text": "113 • Catlike Agility • Po przewrocie chwilowo rośnie Evasion."
+    },
+    {
+      "id": "AscendancyMercenary2Small7",
+      "additional_text": "Witchhunter 1/8 • Area of Effect"
+    },
+    {
+      "id": "AscendancyMercenary2Notable7",
+      "additional_text": "Witchhunter 2/8 • Zealous Inquisition • Zabite przez Ciebie cele mogą eksplodować. Na demonach i nieumarłych szansa jest podwojona."
+    },
+    {
+      "id": "AscendancyMercenary2Small1",
+      "additional_text": "Witchhunter 3/8 • Damage vs Low Life Enemies"
+    },
+    {
+      "id": "AscendancyMercenary2Notable1",
+      "additional_text": "Witchhunter 4/8 • Pitiless Killer • Culling Strike dobija osłabionych przeciwników."
+    },
+    {
+      "id": "AscendancyMercenary2Small3",
+      "additional_text": "Witchhunter 5/8 • Cooldown Recovery Rate"
+    },
+    {
+      "id": "AscendancyMercenary2Notable3_",
+      "additional_text": "Witchhunter 6/8 • Witchbane • Trafieniami obniżasz Concentration wroga. Po 5 s przerwy zacznie ją odzyskiwać."
+    },
+    {
+      "id": "AscendancyMercenary2Small4",
+      "additional_text": "Witchhunter 7/8 • Cooldown Recovery Rate"
+    },
+    {
+      "id": "AscendancyMercenary2Notable4",
+      "additional_text": "Witchhunter 8/8 • No Mercy • Do 40% więcej obrażeń zależnie od utraconego Concentration wroga. Utrzymuj ostrzał, gdy jest bezpiecznie."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemPermafrostBolts",
+      "additional_text": "Poziomy 1–13. Zamrażaj, aż pojawi się Freeze. Samo spowolnienie nie wystarczy.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemColdInfusion",
+          "additional_text": "Pierwsze gniazdo. Później możesz przenieść do Hailstorm Rounds."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "additional_text": "Drugie gniazdo na start. Po zmianie na błyskawice można wyjąć."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemFragmentationRounds",
+      "additional_text": "Rozbij w pełni zamrożony cel. W duecie daj żonie czas na naładowanie cięcia.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDoubleBarrel",
+          "additional_text": "Pierwsze gniazdo. Od poziomu 31 przenieś do Shockburst Shards."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "additional_text": "Drugie gniazdo, jeśli masz wolny gem."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemShockburstRounds",
+      "additional_text": "Poziom 14, gem 5. Na grupy i do nakładania Shock. Celuj w pierwszego wroga. Na bossie po porażeniu przełącz na Shockburst Shards. Wsparcia z tym samym numerem są zamienne.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "additional_text": "1. Podstawa dla kuszy fizycznej z dodatkowymi błyskawicami."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "additional_text": "2. Na start, aby ograniczyć koszt szybkiego ostrzału."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+          "additional_text": "2. Zastępuje I, jeśli nadal brakuje many."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPierceTwo",
+          "additional_text": "3. Na grupy. Jeśli Shock pojawia się regularnie, zachowaj Pierce II. Przy czterech gniazdach dołącz Lightning Exposure."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPierceThree",
+          "additional_text": "Zastępuje Pierce II. Przydaje się w dużych grupach."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningExposure",
+          "additional_text": "Od wsparć 4. Przy trzech gniazdach opcja na bossa zamiast Pierce. Przy czterech zachowaj oba. Wymaga porażenia celu."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemStaticShocks",
+          "additional_text": "5. Opcjonalne impulsy po porażeniu. Przy czterech gniazdach zamiast Pierce. Wymaga 5 INT. Nie odnawia Shock."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemVoltaicGrenade",
+      "additional_text": "Opcja od poziomu 22, gem 7. Rzuć przed zwartą grupę i wróć do Galvanic Rounds. Pomiń, jeśli przerywa strzelanie.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemExpedite",
+          "additional_text": "1. Krótsze oczekiwanie na wybuch."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "additional_text": "2. Użyj wolnej kopii po wyposażeniu obu rodzajów amunicji."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemGalvanicShards",
+      "additional_text": "Poziom 31, gem 9. Strzelaj do porażonego celu z bezpiecznego, krótkiego dystansu. Gdy Shock zniknie, wróć do Galvanic Rounds. Priorytet jakości dla większego magazynka.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemDoubleBarrel",
+          "additional_text": "1. Dodatkowy bełt. Przenieś z Fragmentation Rounds."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDoubleBarrelTwo",
+          "additional_text": "1. Zastępuje I. Nadal spowalnia przeładowanie."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDoubleBarrelThree",
+          "additional_text": "1. Zastępuje II. Zachowuje dodatkowy bełt bez kary do przeładowania."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "additional_text": "2. Wzmacnia obrażenia żywiołów z ataku."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "additional_text": "3. Użyj drugiej kopii. Pierwszą zostaw w Galvanic Rounds."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "additional_text": "4. Szybszy ostrzał, jeśli masz dość many."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "additional_text": "5. Gdy często strzelasz z bliska. Nie podchodź do bossa w trakcie jego ataku."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+      "additional_text": "Pierwsze 30 Spirit po przejściu na błyskawice. Zabij porażonego wroga trafieniem ataku, by kolejne trafienia przywołały błyskawice.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "additional_text": "1. Po wsparciu głównych ataków użyj wolnej kopii."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "additional_text": "2. Dodatkowa kopia po wyposażeniu Shockburst Shards."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "additional_text": "Przy 60 Spirit włącz razem z Herald of Thunder. Zwiększa Evasion i odrzuca napastników po trafieniu. Pilnuj wymagań DEX.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMaim",
+          "additional_text": "1. Gale Force spowalnia trafionych napastników. Po trafieniu odzyskaj dystans."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "additional_text": "2. Zwiększa obszar fali Gale Force. Nie podnosi Evasion."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemAttrition",
+      "additional_text": "Przy 90 Spirit dołącz do obu. Na długi pojedynek przy 60 Spirit można zastąpić Herald of Thunder. Po zdobyciu Pitiless Killer nie licz Culling Strike drugi raz."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHailstormRounds",
+      "additional_text": "Opcja od poziomu 41. Salwa lodu ułatwi żonie naładowanie Worldcutter. Poczekaj na zgromadzenie bełtów.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemColdInfusion",
+          "additional_text": "Przenieś z Permafrost Bolts. Przy braku INT zdejmij to wsparcie przed dołożeniem Static Shocks."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemPlasmaBlast",
+      "additional_text": "Opcja od poziomu 52. Z bezpiecznej pozycji naładuj do końca. Jeśli trafienie nałoży Shock, od razu przejdź do Shockburst Shards.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "additional_text": "Przenieś z Permafrost Bolts."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemVolt",
+          "additional_text": "Dodatkowe obrażenia po przemieszczeniu się."
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "Obrażenia fizyczne i dodane błyskawice, potem Attack Speed. Porównaj też przeładowanie i zużycie many."
+    },
+    {
+      "inventory_id": "Helm1",
+      "additional_text": "Life i brakujące odporności. Pilnuj DEX dla Wind Dancer i INT dla wsparć."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "Life, odporności, Armour i Evasion. Uwzględnij runy. Sprawdź, czy po zmianie łatwo utrzymać dystans."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "additional_text": "Life i odporności, potem Attack Speed. Jeżeli rękawice zapewniają wysysanie many, sprawdź kilka salw na bossie po zmianie."
+    },
+    {
+      "inventory_id": "Boots1",
+      "additional_text": "Movement Speed, następnie Life i brakujące odporności. W kampanii celuj w 15–20% ruchu. Sprawdź STR po zmianie."
+    },
+    {
+      "inventory_id": "Belt1",
+      "additional_text": "Life, odporności i użyteczne gniazda charmów. Zachowaj zapas many lub odzyskiwanie z fiolek, jeśli tego potrzebujesz."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "additional_text": "Poziomy Projectile Skills, potrzebne atrybuty, Life i odporności. Sprawdź koszt strzałów po podniesieniu poziomu."
+    },
+    {
+      "inventory_id": "Ring1",
+      "additional_text": "Uzupełnij najsłabszą odporność i Life. W razie potrzeby dobierz atrybuty. Role obu pierścieni można zamienić."
+    },
+    {
+      "inventory_id": "Ring2",
+      "additional_text": "Domknij odporności. Potem celność, obrażenia fizyczne lub błyskawice dodane do ataków i ewentualnie mana."
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Aktualna baza, szybkie odzyskanie życia w zagrożeniu i niski koszt w ładunkach.",
+      "slot_x": 0
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Odzyskiwana ilość i odnawianie ładunków podczas dłuższej walki z jednym celem.",
+      "slot_x": 1
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Jeśli przeszkadza Freeze, zacznij od Thawing Charm. Dostosuj do zagrożeń w danej strefie.",
+      "slot_x": 2
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Jeśli masz drugie gniazdo i przerywa Ci Stun, rozważ Stone Charm.",
+      "slot_x": 3
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Jeśli dostępne, dobierz do żywiołu przeciwnika. Sprawdzaj odporności także bez chwilowej premii.",
+      "slot_x": 4
+    }
+  ]
+}

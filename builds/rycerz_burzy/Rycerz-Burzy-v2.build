@@ -1,0 +1,677 @@
+{
+  "name": "Rycerz Burzy v2 | Knight",
+  "author": "ChatGPT",
+  "description": "22.12.2026 · Miecz dwuręczny. Od poziomu 3 Bloodied Blade i Charged Slash. Od 6 Earthrend, po pierwszej próbie u giermka. Spirit 30/60/90 · War Banner, Wind Dancer, Attrition. Numery pasywów podają kolejność.",
+  "ascendancy": "Duelist2",
+  "passives": [
+    {
+      "id": "projectiles18",
+      "additional_text": "001 • Attack Damage"
+    },
+    {
+      "id": "dexterity26",
+      "additional_text": "002 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "dexterity27",
+      "additional_text": "003 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "dexterity28",
+      "additional_text": "004 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "duelist_mercenary_notable2",
+      "additional_text": "005 • Guts and Glory"
+    },
+    {
+      "id": "projectiles7",
+      "additional_text": "006 • Melee Damage"
+    },
+    {
+      "id": "projectiles6__",
+      "additional_text": "007 • Melee Damage"
+    },
+    {
+      "id": "projectiles28_",
+      "additional_text": "008 • Armed to the Teeth"
+    },
+    {
+      "id": "dexterity29",
+      "additional_text": "009 od 4 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "dexterity30_",
+      "additional_text": "010 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength37",
+      "additional_text": "011 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength36",
+      "additional_text": "012 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "two_handed7",
+      "additional_text": "013 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed5_",
+      "additional_text": "014 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed6",
+      "additional_text": "015 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed20",
+      "additional_text": "016 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed14",
+      "additional_text": "017 • Colossal Weapon"
+    },
+    {
+      "id": "two_handed17",
+      "additional_text": "018 od 16 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed18",
+      "additional_text": "019 • Overwhelm"
+    },
+    {
+      "id": "life_regeneration25",
+      "additional_text": "020 od 12 • Life Regeneration"
+    },
+    {
+      "id": "life_regeneration17_",
+      "additional_text": "021 • Hard to Kill"
+    },
+    {
+      "id": "two_handed15",
+      "additional_text": "022 od 16 • Curved Weapon"
+    },
+    {
+      "id": "strength38",
+      "additional_text": "023 od 12 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "armour_and_evasion4",
+      "additional_text": "024 • Armour and Evasion"
+    },
+    {
+      "id": "armour_and_evasion13",
+      "additional_text": "025 • Backup Plan"
+    },
+    {
+      "id": "strength39_",
+      "additional_text": "026 od 23 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength40_",
+      "additional_text": "027 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength41",
+      "additional_text": "028 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "rage8",
+      "additional_text": "029 • Rage on Hit • Po 31 zamień Rage I na Defensive Stance w Bloodied Blade."
+    },
+    {
+      "id": "rage7",
+      "additional_text": "030 • Rage on Hit"
+    },
+    {
+      "id": "rage9",
+      "additional_text": "031 • Rage on Hit"
+    },
+    {
+      "id": "rage10",
+      "additional_text": "032 • Prolonged Fury"
+    },
+    {
+      "id": "strength50",
+      "additional_text": "033 od 27 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength79",
+      "additional_text": "034 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "attack_speed28",
+      "additional_text": "035 • Attack Speed"
+    },
+    {
+      "id": "attack_speed13_",
+      "additional_text": "036 • Attack Speed"
+    },
+    {
+      "id": "attack_speed4",
+      "additional_text": "037 • Attack Speed"
+    },
+    {
+      "id": "attack_speed33",
+      "additional_text": "038 • Mass Hysteria"
+    },
+    {
+      "id": "attributes30_",
+      "additional_text": "039 od 11 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "dexterity13",
+      "additional_text": "040 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "attack23_",
+      "additional_text": "041 • Attack Damage"
+    },
+    {
+      "id": "auras9",
+      "additional_text": "042 • Presence Area"
+    },
+    {
+      "id": "auras2",
+      "additional_text": "043 • Presence Area"
+    },
+    {
+      "id": "attack29",
+      "additional_text": "044 • Presence Present • W pobliżu giermka lub drugiego gracza zyskasz premię do ataków."
+    },
+    {
+      "id": "armour_and_evasion27",
+      "additional_text": "045 od 5 • Stun Threshold"
+    },
+    {
+      "id": "armour_and_evasion28",
+      "additional_text": "046 • Effortless Grace"
+    },
+    {
+      "id": "strength42",
+      "additional_text": "047 od 28 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength22",
+      "additional_text": "048 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength21",
+      "additional_text": "049 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength19",
+      "additional_text": "050 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "melee19",
+      "additional_text": "051 • Melee Damage"
+    },
+    {
+      "id": "melee56",
+      "additional_text": "052 • Melee Damage"
+    },
+    {
+      "id": "melee55",
+      "additional_text": "053 • Smash"
+    },
+    {
+      "id": "two_handed1",
+      "additional_text": "054 od 49 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed2",
+      "additional_text": "055 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed3",
+      "additional_text": "056 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed13",
+      "additional_text": "057 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed16",
+      "additional_text": "058 • Shockwaves"
+    },
+    {
+      "id": "two_handed4",
+      "additional_text": "059 od 56 • Two Handed Damage"
+    },
+    {
+      "id": "two_handed8",
+      "additional_text": "060 • Singular Purpose"
+    },
+    {
+      "id": "strength76",
+      "additional_text": "061 od 34 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "attributes18",
+      "additional_text": "062 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "attributes17_",
+      "additional_text": "063 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "rage3",
+      "additional_text": "064 • Maximum Rage"
+    },
+    {
+      "id": "rage2",
+      "additional_text": "065 • Maximum Rage"
+    },
+    {
+      "id": "rage1",
+      "additional_text": "066 • Maximum Rage"
+    },
+    {
+      "id": "rage6",
+      "additional_text": "067 • Battle Trance"
+    },
+    {
+      "id": "duelist105",
+      "additional_text": "068 od 62 • Two Handed Damage"
+    },
+    {
+      "id": "duelist93",
+      "additional_text": "069 • Two Handed Damage"
+    },
+    {
+      "id": "duelist74",
+      "additional_text": "070 • Two Handed Damage. Wróć do 66 po Ignore Pain. Dalsza droga do Greatsword jest opcjonalna po poziomie 90."
+    },
+    {
+      "id": "rage4",
+      "additional_text": "071 od 66 • Rage when Hit"
+    },
+    {
+      "id": "rage5",
+      "additional_text": "072 • Ignore Pain"
+    },
+    {
+      "id": "strength23",
+      "additional_text": "073 od 48 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength24_",
+      "additional_text": "074 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "marauder_brute_notable2",
+      "additional_text": "075 • Relentless"
+    },
+    {
+      "id": "attributes85",
+      "additional_text": "076 od 63 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "strength71",
+      "additional_text": "077 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "boosted_skills4",
+      "additional_text": "078 • Boosted Skill Damage • Najpierw włóż Ancestral Call do Charged Slash. Jeśli go nie masz, wróć tu później."
+    },
+    {
+      "id": "boosted_skills14",
+      "additional_text": "079 • Boosted Skill Area of Effect"
+    },
+    {
+      "id": "boosted_skills15",
+      "additional_text": "080 • Boosted Skill Area of Effect"
+    },
+    {
+      "id": "boosted_skills3",
+      "additional_text": "081 • For Battle • Onslaught po zabiciu wzmocnionym atakiem."
+    },
+    {
+      "id": "boosted_skills5",
+      "additional_text": "082 od 78 • Boosted Skill Intimidate Chance"
+    },
+    {
+      "id": "boosted_skills6__",
+      "additional_text": "083 • Boosted Skill Intimidate Chance"
+    },
+    {
+      "id": "boosted_skills2",
+      "additional_text": "084 • For Justice • Wzmocnione trafienia mogą zastraszyć cel."
+    },
+    {
+      "id": "strength85",
+      "additional_text": "085 od 76 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "banners3",
+      "additional_text": "086 • Banner Glory Gained"
+    },
+    {
+      "id": "banners14",
+      "additional_text": "087 • Banner Duration"
+    },
+    {
+      "id": "banners11",
+      "additional_text": "088 • Symbol of Defiance • Postawienie sztandaru odzyskuje po 8% maks. życia i many."
+    },
+    {
+      "id": "life_regeneration33",
+      "additional_text": "089 od 34 • Life Regeneration"
+    },
+    {
+      "id": "life_regeneration35",
+      "additional_text": "090 • Life Regeneration"
+    },
+    {
+      "id": "life_regeneration34",
+      "additional_text": "091 • Life Regeneration"
+    },
+    {
+      "id": "life_regeneration4_",
+      "additional_text": "092 • Mass Rejuvenation"
+    },
+    {
+      "id": "attributes6",
+      "additional_text": "093 od 77 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "armour47",
+      "additional_text": "094 • Armour"
+    },
+    {
+      "id": "armour46",
+      "additional_text": "095 • Armour"
+    },
+    {
+      "id": "armour48",
+      "additional_text": "096 • Armour"
+    },
+    {
+      "id": "armour49",
+      "additional_text": "097 • Tempered Defences • Pancerz pomoże także przeciw trafieniom żywiołami."
+    },
+    {
+      "id": "strength84",
+      "additional_text": "098 od 85 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "attributes7",
+      "additional_text": "099 • DEX +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "sword1",
+      "additional_text": "100 • Sword Damage"
+    },
+    {
+      "id": "sword7_",
+      "additional_text": "101 • Sword Speed"
+    },
+    {
+      "id": "sword8",
+      "additional_text": "102 • Sword Speed"
+    },
+    {
+      "id": "sword11_",
+      "additional_text": "103 • Sword Damage"
+    },
+    {
+      "id": "sword13",
+      "additional_text": "104 • Sword Damage"
+    },
+    {
+      "id": "sword18",
+      "additional_text": "105 • Spirit of Daresso • Używaj Charged Slash z Ready Stance. Szansa na echo wynosi 20%."
+    },
+    {
+      "id": "sword14",
+      "additional_text": "106 od 103 • Ripping Blade • Szybsze ataki mieczem po zabiciu wrogów."
+    },
+    {
+      "id": "strength70",
+      "additional_text": "107 od 93 • STR +5. W razie potrzeby wybierz atrybut wymagany przez miecz lub gem."
+    },
+    {
+      "id": "glory13",
+      "additional_text": "108 • Presence Area"
+    },
+    {
+      "id": "glory11",
+      "additional_text": "109 • Glory Generation and Attack Damage"
+    },
+    {
+      "id": "glory12",
+      "additional_text": "110 • Glory Generation and Attack Damage"
+    },
+    {
+      "id": "glory16",
+      "additional_text": "111 • Thrill of the Fight • Po wydaniu 100 Glory na War Banner masz 6 s premii do ataku."
+    },
+    {
+      "id": "armour14",
+      "additional_text": "112 od 75 • Armour"
+    },
+    {
+      "id": "armour35",
+      "additional_text": "113 • Sturdy Metal • Najlepiej działa z pancerzem o wysokim Armour."
+    },
+    {
+      "id": "duelist77",
+      "level_interval": [
+        91,
+        100
+      ],
+      "additional_text": "114 od 70 • Two Handed Damage. Opcja po poziomie 90."
+    },
+    {
+      "id": "duelist76",
+      "level_interval": [
+        92,
+        100
+      ],
+      "additional_text": "115 • Two Handed Damage. Opcja po poziomie 90."
+    },
+    {
+      "id": "duelist52",
+      "level_interval": [
+        93,
+        100
+      ],
+      "additional_text": "116 • Greatsword. Opcja po poziomie 90. Zwiększa zasięg uderzeń Strike bronią dwuręczną."
+    },
+    {
+      "id": "AscendancyDuelist2Small3",
+      "additional_text": "Knight 1/8 • Companion Damage"
+    },
+    {
+      "id": "AscendancyDuelist2Notable1",
+      "additional_text": "Knight 2/8 • Esteemed Mentor. Giermkowi daj miecz, Earthrend i opcjonalnie hełm Leer Cast."
+    },
+    {
+      "id": "AscendancyDuelist2Small6",
+      "additional_text": "Knight 3/8 • Banner Duration"
+    },
+    {
+      "id": "AscendancyDuelist2Notable6",
+      "additional_text": "Knight 4/8 • Bannerlord of the Kalguur. Do Kalguuran Standard włóż Shock, potem Lightning Exposure."
+    },
+    {
+      "id": "AscendancyDuelist2Small1_",
+      "additional_text": "Knight 5/8 • Banner Area"
+    },
+    {
+      "id": "AscendancyDuelist2Notable9",
+      "additional_text": "Knight 6/8 • Lead the Crusade. Wybierz Crusade of Justice."
+    },
+    {
+      "id": "AscendancyDuelist2Small7_",
+      "additional_text": "Knight 7/8 • Armour and Evasion"
+    },
+    {
+      "id": "AscendancyDuelist2Notable7",
+      "additional_text": "Knight 8/8 • Honourbound. Wydawanie Glory buduje Valour poza stanem Honourbound."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemChargedSlash",
+      "additional_text": "Od poziomu 3. Główny atak. Priorytet poziomu i jakości. Z Ready Stance uderzasz obrotem i pociskami. Bez postawy możesz nałożyć Shock.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "additional_text": "Pierwsze gniazdo. Wybieraj miecze z obrażeniami fizycznymi lub od błyskawic."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "additional_text": "Drugie gniazdo. Wymień na II, kiedy będzie dostępny."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "additional_text": "Zastępuje I."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemVolt",
+          "additional_text": "Do trzeciego gniazda przed Ancestral Call. Potem do czwartego, gdy dużo się poruszasz."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemAncestralCall",
+          "additional_text": "Priorytet w trzecim gnieździe od wsparć poziomu 4. Wymień Volt, jeśli brakuje miejsca."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemAncestralCallTwo",
+          "additional_text": "Zastępuje I. Wzmocnienie co 3 sekundy."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "additional_text": "Do piątego gniazda lub zamiast Volt, gdy walczysz w miejscu. Pilnuj kosztu many."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBloodiedBlade",
+      "additional_text": "Od poziomu 3. Przytrzymaj do Ready Stance, następnie użyj Charged Slash. Przy problemach z maną zostań na niskim poziomie gemu.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "additional_text": "Przyspiesza przygotowanie ataku."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemRage",
+          "additional_text": "Na start do drugiego gniazda. Po punktach 29–31 zamień na Defensive Stance."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDefensiveStance",
+          "additional_text": "Guard po wejściu w Ready Stance. Po punktach 29–31 zastępuje Rage I."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemEarthrend",
+      "additional_text": "Od poziomu 6. Przed pierwszą próbą użyj z Ready Stance na bossa. Potem przekaż giermkowi razem z mieczem dwuręcznym.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemGalvanisingBlades",
+          "additional_text": "Premia do obrażeń wręcz przy ostrzach do 2 m."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemGalvanisingBladesTwo",
+          "additional_text": "Zastępuje I. Do pięciu ostrzy po 4% więcej obrażeń wręcz."
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemUpheaval",
+          "additional_text": "Drugie gniazdo. Dodatkowa szczelina kosztem szybkości i obrażeń giermka."
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "additional_text": "Od poziomu 10. Pierwsze 30 Spirit. Przy 100 Glory postaw przy wrogu. Do Kalguuran Standard po drugiej próbie dodaj Shock i później Lightning Exposure."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "additional_text": "Przy 60 Spirit włącz obok War Banner. Unik i odrzucenie po trafieniu. Utrzymuj dostępny poziom DEX."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemAttrition",
+      "additional_text": "Przy 90 Spirit dołącz do dwóch pozostałych. Na długi pojedynek możesz zamiast Wind Dancer użyć wcześniej."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWorldcutter",
+      "additional_text": "Opcjonalnie od poziomu 41. Na bezpiecznie unieruchomionym celu ładuj do trzeciego stopnia i puść. Na ruchliwym wróć do Charged Slash.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "additional_text": "Dla uderzenia z bliska."
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+          "additional_text": "Przy mieczu z wysokimi obrażeniami fizycznymi."
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "additional_text": "Obrażenia fizyczne, Attack Speed, dodatkowe błyskawice. Przed utratą +poziomów Melee porównaj Charged Slash. Stary miecz może przejąć giermek."
+    },
+    {
+      "inventory_id": "Helm1",
+      "additional_text": "Life, odporności, Armour lub Evasion. Sprawdź INT wymagane przez rękawice i gemy."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "additional_text": "Life, odporności i wysoki Armour. Evasion jako uzupełnienie. Uwzględnij runy przy porównaniu."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "additional_text": "Attack Speed dla płynnego wejścia w postawę, Life i odporności. Porównaj też dodane obrażenia do ataków."
+    },
+    {
+      "inventory_id": "Boots1",
+      "additional_text": "Movement Speed, następnie Life i odporności. W kampanii celuj w 15–20% ruchu, by łatwiej wracać do zwarcia."
+    },
+    {
+      "inventory_id": "Belt1",
+      "additional_text": "Life, odporności i użyteczne gniazda charmów. Zachowaj zapas many lub odzyskiwanie z fiolek, jeśli tego potrzebujesz."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "additional_text": "DEX dla Charged Slash i Wind Dancer, STR dla miecza, następnie Life i odporności. Uwzględnij też wymagania INT."
+    },
+    {
+      "inventory_id": "Ring1",
+      "additional_text": "Uzupełnij najsłabszą odporność i Life. W razie potrzeby dobierz atrybuty. Role obu pierścieni można zamienić."
+    },
+    {
+      "inventory_id": "Ring2",
+      "additional_text": "Domknij odporności. Potem celność, obrażenia fizyczne lub błyskawice dodane do ataków i ewentualnie mana."
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Aktualna baza, szybkie odzyskanie życia w zagrożeniu i niski koszt w ładunkach.",
+      "slot_x": 0
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Odzyskiwana ilość i odnawianie ładunków podczas dłuższej walki z jednym celem.",
+      "slot_x": 1
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Jeśli przeszkadza Freeze, zacznij od Thawing Charm. Dostosuj do zagrożeń w danej strefie.",
+      "slot_x": 2
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Jeśli masz drugie gniazdo i przerywa Ci Stun, rozważ Stone Charm.",
+      "slot_x": 3
+    },
+    {
+      "inventory_id": "Flask1",
+      "additional_text": "Jeśli dostępne, dobierz do żywiołu przeciwnika. Sprawdzaj odporności także bez chwilowej premii.",
+      "slot_x": 4
+    }
+  ]
+}

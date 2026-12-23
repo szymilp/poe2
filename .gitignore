@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Oryginalne eksporty postaci pozostają lokalne.
+**/poe_ninja_exports/*
+!**/poe_ninja_exports/.gitkeep
