@@ -1,5 +1,35 @@
 # Rycerz Burzy · wrażenia i zalecenia po sesjach
 
+## 2026-12-26 11:30 · poziom 53 · akt IV i tempo zabijania
+
+[Eksport Zbyszka](poe_ninja_exports/Zbyszek_z_Bogdanca_202612261130.txt) · [Poprzedni pomiar z 22.12, 22:31](poe_ninja_exports/Zbyszek_z_Bogdanca_202612222231.txt) · plan v2 z 22.12.2026
+
+**Wrażenia graczki.** W akcie IV przeciwnicy wydają się ginąć trochę wolniej niż w III. Różnica jest zauważalna, ale niewielka. Pytanie dotyczy kolejności wymiany sprzętu.
+
+**Na następną sesję.** Zacznij od rękawic. Jeśli masz jeszcze [Rage Hold z 21.12](poe_ninja_exports/Zbyszek_z_Bogdanca_202612211431.txt), porównaj je z Eagle Nails na kilku podobnych grupach w tej samej strefie, bez stawiania War Banner. Zmieniaj tylko rękawice. Sprawdź, jak często po Bloodied Blade → Charged Slash musisz jeszcze raz ciąć i czy zdążasz przed unikiem. Rage Hold przyspieszają ataki. Jeśli wrogom po obrocie regularnie zostaje odrobina życia, szukaj przede wszystkim dodatkowych obrażeń na trafienie. Wróć do Eagle Nails, jeśli nie czujesz poprawy albo częściej musisz się wycofywać.
+
+### Kolejność wymian
+
+| Priorytet | Czego szukać | Co daje lub kosztuje zmiana |
+| --- | --- | --- |
+| 1 · Eagle Nails | Dodane Physical lub Lightning Damage to Attacks, około 10% Attack Speed, potem Life. Przy obecnej reszcie sprzętu wystarczy 6% Cold na nowych rękawicach, żeby utrzymać 75%. | Rage Hold dają 10% Attack Speed i po 13% Fire oraz Lightning. Przy karze −30% przewidywane Fire / Cold / Lightning to **62 / 69 / 75%**. Tracisz z rękawic 16 Life, 29 many, 197 Evasion i premię do Deflection. Masz 127 STR i 18 INT przy wymaganych 13 STR i 13 INT. |
+| 2 · Rage Trap | Celuj w 60+ Life i 20–26% Fire. Z Rage Hold wystarczy 13% Fire i 6% Cold na pasie, żeby domknąć oba żywioły. | Obecny pas daje 11 Life i żadnych odporności. Zachowaj przynajmniej jedno gniazdo na pasie, drugie daje Kabala Clan Relic. Sprawdź manę na bossie po utracie 25 many, 36% zwiększonego odzysku many z fiolek i 15% zwiększonego zysku ładunków. |
+| 3 · Wrath Stride | 15–20% Movement Speed, około 60 Life i 19% Fire. Ruch pomoże szybciej wracać do celu. | Przy obecnym zestawie bez 19% Fire z butów zostanie 30%. Buty mają też 14% Cold. Po zmianie rękawic sprawdź ponownie zapas Cold. |
+
+**Później Sorrow Skin.** Szukaj Life i wyższego Armour. Zbroja zyskała dwie Lesser Desert Rune, razem daje 20% Fire i 21% Cold. Uwzględnij obie wartości przy zmianie. Zachowaj biżuterię. Loath Knuckle przywraca 11 many za zabicie, Dragon Grasp daje łącznie 36% Lightning, a bez Viper Charm zostałoby 7 INT przy wymaganych 10.
+
+### Co zmieniło się od aktu III
+
+**Miecz zostaje.** Tempest Skewer zachował +2 do poziomu Melee Skills, ma 18% Attack Speed i łącznie 4–67 Lightning Damage z runą. Przy obu pomiarach PoB liczy Charged Slash w grupie 4 na zestawie 1, z postawionym War Banner, 30 Rage i jednym pobliskim rzadkim lub unikatowym wrogiem. Średnie obrażenia wzrosły z **537 do 962**, tempo z **1,79 do 2,26 ataku/s**. Te liczby nie mierzą czasu zabijania grup obrotem z Ready Stance. Nie znamy przyczyny różnicy odczuwanej w akcie IV.
+
+**Bez wymiany miecza.** Po teście rękawic, jeśli masz Uncut Skill Gem poziomu 13, podnieś bazowy [Charged Slash](https://poe2db.tw/us/Charged_Slash) z 12 do 13. Spełniasz wymagania poziomu 52 i po 51 STR oraz DEX przy 127 STR i 84 DEX. Z mieczem będzie to poziom 15. Sprawdź koszt many po zmianie. Jeśli masz zapas Blacksmith’s Whetstone, możesz też podnieść [Quality](https://poe2db.tw/us/Quality) miecza z 0% do 20%. Wzmocnisz fizyczną część obrażeń broni, z której korzystają też błyskawice po konwersji.
+
+**Rozwój.** Poziom 45 → 53, 65 zwykłych punktów i 4 Knight. Doszły Mass Hysteria i Mass Rejuvenation oraz dodatkowy Attack Speed i Life Regeneration. Punkt 50 zmienił się z DEX na STR, a 51 jest znów wolny w planie. Od **50** weź **51–53** kolejno Melee Damage → Melee Damage → [Smash](https://poe2db.tw/us/Smash). Potem od 34 idź do Battle Trance (61–67). Bez cofania punktów. Po drugiej próbie widać Bannerlord of the Kalguur oraz Kalguuran Standard z Shock.
+
+**Zasoby i gemy.** Life 1047 → 1187, mana 381 → 444, koszt Charged Slash 22 → 25 przy tych samych wsparciach Lightning Attunement, Elemental Armament II i Volt. Spirit nadal 60, w tym 30 wolne. Po karze −30% Fire wzrosło z 27% do 49%, Lightning z 13% do 74%, Cold ma 75% z zapasem 17 pkt. Widać trzy tatuaże odporności i Eye of Hinekora. Rending Dash 5 jest w zestawie 1, Summon Squire 13 nadal ma Earthrend 10, Galvanising Blades II i Loyalty. Brakuje osobnej oceny doskoku, ostrzy giermka i wcześniejszej próby rękawic.
+
+**Plan v2 bez zmian.** Kolejność wymian dotyczy tego pomiaru. Sprawdzono 26.12.2026 w podlinkowanych opisach, w tym [wymagania Aged Cuffs](https://poe2db.tw/us/Aged_Cuffs) i [drzewko PoB 1.0](https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/blob/dev/src/TreeData/1_0/tree.lua). Poradnik wskazuje 1.0.0c, dokładna wersja klienta nie wynika z eksportu.
+
 ## 2026-12-22 22:31 · poziom 45 · tempo ataków i powrót do zwarcia
 
 [Eksport Zbyszka](poe_ninja_exports/Zbyszek_z_Bogdanca_202612222231.txt) · [Poprzedni pomiar z 21.12, 14:31](poe_ninja_exports/Zbyszek_z_Bogdanca_202612211431.txt) · plan v2 z 22.12.2026
